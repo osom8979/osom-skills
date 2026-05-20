@@ -39,10 +39,11 @@ keywords:
 7. [트리거 검증](rules/trigger-testing.md) — 존재·속성·동작·valid/invalid 경로
 8. [diag · subtest · skip · todo](rules/diag-subtest-skip-todo.md) — TAP 출력 구조화 도구
 9. [파일 조직 · 실행 순서](rules/file-organization.md) — 알파벳 순서 기반 파일 네이밍, 200줄 분할 임계치
-10. [assertion description 컨벤션](rules/assertion-description-convention.md) — `[<scope>/<action>]` prefix, 영어 메시지
-11. [xUnit 스타일 (선택)](rules/xunit-style.md) — `runtests()` 자동 발견, 도입 시점 판단
-12. [실행 — pg_prove](rules/pg-prove-execution.md) — 명령어 옵션, CI 통합
-13. [안티패턴 체크리스트](rules/antipatterns-checklist.md) — 리뷰 시 즉시 지적할 12가지 패턴
+10. [테스트 레이어 격리](rules/test-layer-isolation.md) — 뒤 레이어 RPC 를 앞 레이어 테스트에서 호출 금지
+11. [assertion description 컨벤션](rules/assertion-description-convention.md) — `[<scope>/<action>]` prefix, 영어 메시지
+12. [xUnit 스타일 (선택)](rules/xunit-style.md) — `runtests()` 자동 발견, 도입 시점 판단
+13. [실행 — pg_prove](rules/pg-prove-execution.md) — 명령어 옵션, CI 통합
+14. [안티패턴 체크리스트](rules/antipatterns-checklist.md) — 리뷰 시 즉시 지적할 패턴
 
 ## 작업 절차
 

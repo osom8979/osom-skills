@@ -12,3 +12,4 @@
 - ❌ assertion description이 한글이거나 비일관 → 영어·prefix 통일
 - ❌ 200줄 넘는 테스트 파일 → 카테고리 분할 또는 헬퍼 추출
 - ❌ SECURITY DEFINER 함수에 `SET search_path = ''` 미적용 → 보안 검증 실패
+- ❌ 자기 레이어보다 뒤에 로드되는 RPC/뷰를 setup 에서 호출 → layering 위반, 직접 INSERT 또는 헬퍼로 시딩 ([테스트 레이어 격리](test-layer-isolation.md))
