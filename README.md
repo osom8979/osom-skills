@@ -137,6 +137,7 @@ npx skills remove
 | [`osom-plan-eng`](./skills/osom-plan-eng/SKILL.md) | 기능 요청을 엔지니어링 관점에서 리뷰 (타당성·영향 범위·필요 역할·종속성) | plan, engineering, dependency |
 | [`osom-plan-design`](./skills/osom-plan-design/SKILL.md) | 기능 요청을 디자인/UX 관점에서 리뷰 (플로우·필요 컴포넌트·재사용·접근성) | plan, design, ux |
 | [`osom-plan-dba`](./skills/osom-plan-dba/SKILL.md) | 기능 요청을 DBA 관점에서 리뷰 (스키마·RLS·성능·마이그레이션 안전성) | plan, dba, schema |
+| [`osom-plan-write`](./skills/osom-plan-write/SKILL.md) | 모호한 점을 질문으로 해소한 뒤 Phase별 체크리스트 플랜 파일을 `docs/plans/`에 작성하고 대기 | plan, phase, checklist |
 | [`osom-develop`](./skills/osom-develop/SKILL.md) | Phase별 역할 스킬 분배·병렬 실행·빌드 검증 | pipeline, parallel, build |
 | [`osom-integrate`](./skills/osom-integrate/SKILL.md) | 라우트/타입/i18n/설정 등 크로스커팅 파일 정합성 통합 | integration, routes, i18n |
 | [`osom-refactor`](./skills/osom-refactor/SKILL.md) | 변경된 파일의 중복 제거·복잡성 감소·패턴 통일 | refactor, code quality |
