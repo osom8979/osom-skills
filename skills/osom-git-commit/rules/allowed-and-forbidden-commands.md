@@ -4,7 +4,7 @@
 
 ## 허용된 명령어
 
-- `git diff --cached` — 스테이징된 변경 사항 보기 (`--name-status`, `--name-only`, `-G` 등 조회 옵션 포함)
+- `git diff --cached` — 스테이징된 변경 사항 보기 (`--name-status`, `--name-only`, `--stat`, `-G` 등 조회 옵션과 pathspec 포함)
 - `git log --oneline -10` — 최근 커밋 히스토리 보기
 - `git commit -F -` — 표준 입력으로 메시지를 전달하여 커밋 생성
 - `git log -1` — 직전 커밋 메시지 확인
