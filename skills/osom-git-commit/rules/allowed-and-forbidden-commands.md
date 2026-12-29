@@ -8,7 +8,6 @@
 - `git log --oneline -10` — 최근 커밋 히스토리 보기
 - `git commit -F -` — 표준 입력으로 메시지를 전달하여 커밋 생성
 - `git log -1` — 직전 커밋 메시지 확인
-- `git commit --amend --only -F -` — 이 스킬이 **방금 생성했고 아직 push되지 않은 커밋**에 영문 외 메시지가 검출된 경우에 한해 메시지만 수정
 
 ## 커밋 메시지 전달 방식
 
@@ -27,4 +26,5 @@ COMMIT_MESSAGE
 - `git add *`, `git add .`, `git add -A` — 파일 스테이징은 사용자 책임
 - `git commit -a`, `git commit <path>` — 스테이징되지 않은 변경이 포함됨
 - `git commit --no-verify`, `git commit -n` — 보안 검사 등의 커밋 훅을 우회하지 않음. 훅이 실패하면 원인을 보고하고 중단
+- `git commit --amend`, `git rebase`, `git reset` — 이미 만들어진 커밋은 변경하지 않음
 - `git push` 계열 — push는 절대 자동 수행하지 않음
