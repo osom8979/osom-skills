@@ -3,7 +3,7 @@ name: osom-plan-write
 description: |
   작업 요청을 Phase별 체크리스트가 포함된 플랜 마크다운 파일로 작성해 `docs/plans/`에 저장합니다.
   모호한 항목이 사라질 때까지 먼저 질문하고, 플랜 저장 후에는 구현하지 않고 대기합니다. "플랜 작성해줘", "계획 세워줘"처럼 구현 전 플랜 파일이 필요할 때 사용하세요.
-version: 1.0.0
+version: 1.0.1
 author: "osom8979 <osom8979@gmail.com>"
 license: "MIT"
 homepage: "https://github.com/osom8979/osom-skills"
@@ -60,4 +60,3 @@ keywords: ["plan", "phase", "checklist", "planning", "docs"]
 ## 주의사항
 
 - 이 스킬이 만들거나 수정하는 파일은 플랜 파일뿐입니다.
-- 비즈니스·엔지니어링·디자인·DBA 관점의 리뷰가 필요하면 `/osom-plan-ceo` 등 관점별 스킬을, 전체 파이프라인 실행이 필요하면 `/osom-kickoff`를 안내합니다.

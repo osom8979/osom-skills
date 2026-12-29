@@ -12,7 +12,11 @@ skills/
         ├── <rule-1>.md
         ├── <rule-2>.md
         └── ...
+.legacy/                  ← 사용 중단된 스킬 보관 (배포 대상 아님)
+└── <skill-name>/
 ```
+
+사용을 중단한 스킬은 루트의 `.legacy/`로 옮기고 `README.md` 스킬 목록과 `skills-lock.json`에서 뺍니다. `skills/.legacy/`에 두면 `npx skills add --all`로 설치되므로 반드시 루트에 둡니다. `.legacy/`의 스킬은 유지보수하지 않으며, 배포되는 스킬에서 참조하지 않습니다.
 
 ## 스킬 작성 규칙
 
@@ -66,19 +70,19 @@ skills/
 
 ## 명명 규칙
 
-- **스킬 디렉토리**: `osom-<topic>` (예: `osom-git-commit`, `osom-pgtap-best-practices`)
-- **규칙 파일**: kebab-case 영문 (예: `english-only.md`, `rls-testing.md`)
+- **스킬 디렉토리**: `osom-<topic>` (예: `osom-git-commit`, `osom-plan-write`)
+- **규칙 파일**: kebab-case 영문 (예: `english-only.md`, `plan-file-format.md`)
 - **frontmatter `name`**: 디렉토리명과 동일
 
 ## 변경 시 점검 항목
 
 - [ ] `SKILL.md`에 절차/형식 외 본문 규칙이 남아 있지 않은지
 - [ ] `rules/`의 모든 파일이 `SKILL.md`의 `## 규칙` 인덱스에 등록되어 있는지
-- [ ] 인덱스 링크가 실제 파일을 가리키는지 (`osom-doc-audit` 스킬로 검증 가능)
+- [ ] 인덱스 링크가 실제 파일을 가리키는지
 - [ ] 규칙 파일 1개에 1개 규칙만 들어있는지 (한 파일에 여러 독립 규칙이 섞이지 않았는지)
 - [ ] 파일명이 kebab-case 영문인지
 
 ## 관련 문서
 
-- [README.md](./README.md) — 스킬 목록, 설치 가이드, ROOT 도메인 문서 6종(`COMMANDS.md`/`STRUCTURE.md`/`GUARDRAILS.md`/`DESIGN.md`/`DATABASE.md`/`ARCHITECTURE.md`) 사양
+- [README.md](./README.md) — 스킬 목록, 설치 가이드, 선택적 ROOT 문서 3종(`COMMANDS.md`/`STRUCTURE.md`/`GUARDRAILS.md`) 설명
 - 각 스킬의 `SKILL.md` — 해당 스킬의 진입점과 규칙 인덱스
